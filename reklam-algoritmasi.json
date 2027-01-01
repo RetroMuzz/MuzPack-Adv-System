@@ -108,6 +108,6 @@
   },
   "aradakiKelimeler": ["ve", "artı", "arti", "sonra", "birleşik", "birlesik", "bitişik", "bitisik", "harfi", "tane", "tire", "çizgi", "cizgi", "boşluk", "bosluk", "yanına", "yanina", "and", "plus", "kanka", "knk", "knka", "kanki", "kral", "abi", "abla", "selam", "slm", "ile", "bide", "yaz", "yazın", "yazin", "ekle", "yanı", "yani", "önce", "once", "da", "de", "bak", "kelimesi", "harf", "birlikte", "beraber", "birleştir", "birlestir", "bitişikyaz", "tamam", "tmm", "ok", "evet", "lan", "aga", "reis", "dostum", "arkadaşlar", "gençler", "şimdi", "simdi", "sonuna"],
   "noktaKelimeleri": ["nokta", "dot", "point"],
-  "masumKelimeler": ["hele*", "helal*", "helva*", "helak*", "helin*", "helikopter*", "helen*", "bilet*", "alet*", "palet*", "valet*", "iget*", "ibet*", "itet*", "iset*", "iaet*", "ioet*", "izet*"],
+  "masumKelimeler": ["hele*", "helal*", "helva*", "helak*", "helin*", "helikopter*", "helen*", "bilet*", "alet*", "palet*", "valet*", "iget*", "ibet*", "itet*", "iset*", "iaet*", "ioet*", "izet*", "pixela*", "pixelya", "pixelyaz", "pixelyada", "pixelyadan", "pixelyala", "pixelyaya", "pixelyata", "pixelyatan", "pixelyanin", "pixeliya*", "pixelila*", "piksela*", "pikselya", "pikselyaz", "pikselyada", "pikselyadan", "pikselyala", "pikselyaya", "pikselyata", "pikselyatan", "pikselyanin", "pikseliya*", "pikselila*", "pikselia*"],
   "kapaliKurallar": ["dolgu"]
 }
